@@ -6,7 +6,7 @@ El último faro del valle se ha apagado. Cruza las ruinas, encuentra las llaves 
 
 [**Descargar la demo para Windows**](https://github.com/manusampedro98/el-faro-de-las-ruinas/releases/latest)
 
-![El personaje frente a un centinela al atardecer](combate.png)
+![El personaje frente a un centinela al atardecer](capturas/combate.png)
 
 ## Cómo jugar
 
@@ -22,11 +22,19 @@ Descarga `El-Faro-de-las-Ruinas.zip`, extrae el ZIP completo y abre `El Faro de 
 | Q | Usar una brasa curativa |
 | Esc | Pausar y ajustar el sonido |
 
+## Abrir el proyecto en Unity
+
+1. Clona el repositorio y añade la carpeta raíz a Unity Hub.
+2. Abre el proyecto con **Unity 6000.0.32f1**. Unity instalará los paquetes indicados en el proyecto.
+3. Abre `Assets/Faro/El Faro.unity` y pulsa Play.
+
+La lógica de la aventura está en `Assets/Faro/FaroAdventure.cs`, el combate final en `Assets/Faro/FaroBoss.cs` y el control del personaje en `Assets/Assets/Scripts/Player/Movimiento.cs`.
+
 ## Capturas
 
-![El protagonista en la plataforma del puente roto](puente.png)
+![El protagonista en la plataforma del puente roto](capturas/puente.png)
 
-![Diálogo con Iria en un bocadillo sobre el personaje](dialogo.png)
+![Diálogo con Iria en un bocadillo sobre el personaje](capturas/dialogo.png)
 
 ## Créditos
 
